@@ -1,0 +1,8 @@
+{
+  "node_id": "1",
+  "address": "localhost:8081",
+  "neighbors": [
+    "localhost:8082",
+    "localhost:8084"
+  ]
+}
